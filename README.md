@@ -1,6 +1,6 @@
 # Hey, I'm Tamil 👋
 
-### Computer Science Student | Aspiring Developer
+### Computer Science Student 
 
 ## 👨‍💻 About Me
 
